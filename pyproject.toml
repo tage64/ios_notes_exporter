@@ -1,0 +1,9 @@
+[project]
+name = "ios-notes-exporter"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "apple-notes-parser>=0.2.0",
+]
